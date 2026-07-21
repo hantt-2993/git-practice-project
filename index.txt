@@ -1,1 +1,2 @@
 Contact: John Doe
+Email: jonhn.doe@example.com
