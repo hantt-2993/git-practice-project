@@ -1,0 +1,35 @@
+{
+  "name": "git-practice-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test specs/generated/",
+    "test:headed": "playwright test specs/generated/ --headed",
+    "test:debug": "playwright test specs/generated/ --debug",
+    "test:ui": "playwright test specs/generated/ --ui",
+    "report": "playwright show-report",
+    "generate": "sungen generate --all",
+    "install:browsers": "npx playwright install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hantt-2993/git-practice-project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hantt-2993/git-practice-project/issues"
+  },
+  "homepage": "https://github.com/hantt-2993/git-practice-project#readme",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "yaml": "^2.9.0"
+  }
+}
