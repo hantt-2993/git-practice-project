@@ -1,2 +1,3 @@
 Contact: John Doe
 Email: jonhn.doe@example.com
+Phone :555-0100
