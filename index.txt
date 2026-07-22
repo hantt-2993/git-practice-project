@@ -1,1 +1,2 @@
 Contact: Test 1
+Email: test@example.com
